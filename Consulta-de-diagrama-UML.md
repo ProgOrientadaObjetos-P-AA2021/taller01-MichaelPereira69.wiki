@@ -13,6 +13,7 @@ Los diagramas estructurales muestran la estructura estática del sistema y sus p
 ## Diagrama de clases
 
 Muestra la estructura del sistema, subsistema o componente utilizando clases con sus características, restricciones y relaciones: asociaciones, generalizaciones, dependencias, etc.
+![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/UML-Class-Diagram-Example-Transparent.png)
 
 ## Diagrama de componentes
 
