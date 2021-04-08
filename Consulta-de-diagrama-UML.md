@@ -8,7 +8,7 @@ Pulsa en cualquier diagrama de los que se presentan a continuación para ver má
 Diagramas estructurales
 Los diagramas estructurales muestran la estructura estática del sistema y sus partes en diferentes niveles de abstracción. Existen un total de siete tipos de diagramas de estructura:
 
-
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-MichaelPereira69/blob/main/Figura-2-Diagrama-estructural-del-modelo-alternativo-Modelo-2-p-05-p-001.png)
 
 Diagrama de clases
 Muestra la estructura del sistema, subsistema o componente utilizando clases con sus características, restricciones y relaciones: asociaciones, generalizaciones, dependencias, etc.
