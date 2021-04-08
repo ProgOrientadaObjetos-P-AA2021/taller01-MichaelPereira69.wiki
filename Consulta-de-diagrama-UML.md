@@ -10,7 +10,7 @@ Los diagramas estructurales muestran la estructura estática del sistema y sus p
 
 ![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-MichaelPereira69/blob/main/Figura-2-Diagrama-estructural-del-modelo-alternativo-Modelo-2-p-05-p-001.png)
 
-Diagrama de clases
+## Diagrama de clases
 
 Muestra la estructura del sistema, subsistema o componente utilizando clases con sus características, restricciones y relaciones: asociaciones, generalizaciones, dependencias, etc.
 
